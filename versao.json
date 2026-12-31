@@ -1,11 +1,9 @@
 {
- "code": 15,
- "name": "1.5",
+ "code": 16,
+ "name": "1.6",
  "notes": [
-  "Canais novos: agora são mais de 50, em nova ordem",
-  "10 emissoras tocam pelo sinal próprio",
-  "Guia de canais ao lado do vídeo, com OK",
-  "Canais favoritos primeiro na sequência"
+  "19 canais novos, incluindo 8 da RTP de Portugal",
+  "A lista de canais agora se atualiza sozinha"
  ],
- "sha256": "23cd19a2d7942407a65363eb9f68e176f9b8a392c63f569052f15b2e2767e0dd"
+ "sha256": "f14b519b941e02720398a045280083beb003e98f46793abcf7c97ee8a657bdc1"
 }
