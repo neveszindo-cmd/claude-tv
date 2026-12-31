@@ -1,9 +1,9 @@
 {
- "code": 16,
- "name": "1.6",
+ "code": 17,
+ "name": "1.6.1",
  "notes": [
   "19 canais novos, incluindo 8 da RTP de Portugal",
   "A lista de canais agora se atualiza sozinha"
  ],
- "sha256": "f14b519b941e02720398a045280083beb003e98f46793abcf7c97ee8a657bdc1"
+ "sha256": "2c5cdf0c4508e5ecb5f49faf0a03b218f8fa304126e8cb28297f734aed83efc0"
 }
