@@ -1,11 +1,11 @@
 {
- "code": 14,
- "name": "1.4",
+ "code": 15,
+ "name": "1.5",
  "notes": [
-  "Abertura nova: a TVzinha pula para o sofá",
-  "Letra nova",
-  "Notícias, clima e mercado ao vivo, na área Agora",
-  "Os aplicativos abrem dentro do Claude TV"
+  "Canais novos: agora são mais de 50, em nova ordem",
+  "10 emissoras tocam pelo sinal próprio",
+  "Guia de canais ao lado do vídeo, com OK",
+  "Canais favoritos primeiro na sequência"
  ],
- "sha256": "f26aa36a77a884b61d296ab71b87dd92c65bb2165694119dcea3158171d4f957"
+ "sha256": "23cd19a2d7942407a65363eb9f68e176f9b8a392c63f569052f15b2e2767e0dd"
 }
